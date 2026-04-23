@@ -1,51 +1,17 @@
-# Prerequisites
-*.d
+# Игнорировать всё в папке src
+src/*
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
+# Но исключить файлы .sh и .csv в папках ex00, ex01, ex02, ex03
+!src/ex00/*.sh
+!src/ex00/*.csv
+!src/ex01/*.sh
+!src/ex01/*.csv
+!src/ex02/*.sh
+!src/ex02/*.csv
+!src/ex03/*.sh
+!src/ex03/*.csv
 
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# Также можно добавить игнорирование системных файлов
+.DS_Store
+*.swp
+*~
