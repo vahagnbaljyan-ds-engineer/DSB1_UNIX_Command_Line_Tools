@@ -1,17 +1,24 @@
-# Игнорировать всё в папке src
+# Игнорировать ВСЕ файлы в src, КРОМЕ папок ex00, ex01, ex02, ex03
 src/*
+!src/ex00/
+!src/ex01/
+!src/ex02/
+!src/ex03/
 
-# Но исключить файлы .sh и .csv в папках ex00, ex01, ex02, ex03
+# В этих папках игнорировать все файлы, кроме .sh и .csv
+src/ex00/*
 !src/ex00/*.sh
 !src/ex00/*.csv
+src/ex01/*
 !src/ex01/*.sh
 !src/ex01/*.csv
+src/ex02/*
 !src/ex02/*.sh
 !src/ex02/*.csv
+src/ex03/*
 !src/ex03/*.sh
 !src/ex03/*.csv
 
-# Также можно добавить игнорирование системных файлов
+# Игнорировать системные файлы
+*.Zone.Identifier
 .DS_Store
-*.swp
-*~
