@@ -8,8 +8,9 @@ src/*
 # В этих папках игнорировать все файлы, кроме .sh и .csv
 src/ex00/*
 !src/ex00/*.sh
-!src/ex00/*.csv
+!src/ex00/*.json
 src/ex01/*
+!src/ex01/*.jq
 !src/ex01/*.sh
 !src/ex01/*.csv
 src/ex02/*
